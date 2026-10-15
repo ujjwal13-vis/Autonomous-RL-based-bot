@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+# ROS / colcon
+build/
+install/
+log/
+# Generated experiments and model checkpoints
+runs/
+*.zip
+# Local tools
+.DS_Store
